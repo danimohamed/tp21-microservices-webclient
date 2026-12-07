@@ -69,3 +69,23 @@
 2026-12-05T04:00:47.211+01:00  INFO 29668 --- [service-voiture] [nio-8289-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
 2026-12-05T04:00:47.211+01:00  INFO 29668 --- [service-voiture] [nio-8289-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
 2026-12-05T04:00:47.213+01:00  INFO 29668 --- [service-voiture] [nio-8289-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-05T04:05:13.832+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:10:13.846+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:15:13.851+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:20:13.860+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:25:13.873+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:30:13.885+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:35:13.899+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:40:13.908+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:45:13.913+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:50:13.928+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:55:13.930+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:00:13.940+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:05:13.945+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:10:13.954+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:15:13.957+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:20:13.973+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:25:13.988+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:30:14.003+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:35:14.014+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:40:14.017+01:00  INFO 29668 --- [service-voiture] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration

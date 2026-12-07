@@ -51,3 +51,23 @@
 2026-12-05T04:00:33.902+01:00  INFO 2392 --- [service-webclient] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
 2026-12-05T04:00:33.902+01:00  INFO 2392 --- [service-webclient] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
 2026-12-05T04:00:33.994+01:00  INFO 2392 --- [service-webclient] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-05T04:05:02.047+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:10:02.052+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:15:02.058+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:20:02.073+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:25:02.079+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:30:02.092+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:35:02.102+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:40:02.106+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:45:02.122+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:50:02.128+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:55:02.136+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:00:02.148+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:05:02.158+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:10:02.159+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:15:02.169+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:20:02.175+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:25:02.186+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:30:02.192+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:35:02.205+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:40:02.219+01:00  INFO 2392 --- [service-webclient] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
